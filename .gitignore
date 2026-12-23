@@ -1,0 +1,6 @@
+node_modules/
+# Your bot token lives here when running on your own PC. Never upload it.
+.env
+# Saved bot data (balances, applications, settings). It stays on the host.
+data/
+*.log

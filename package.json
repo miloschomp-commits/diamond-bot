@@ -1,0 +1,21 @@
+{
+  "name": "diamond-bot",
+  "version": "1.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~5.9.2"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
